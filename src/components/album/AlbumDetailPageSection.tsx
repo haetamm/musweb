@@ -7,9 +7,9 @@ import SongDetailTable from '../common/SongDetailTable';
 import Image from 'next/image';
 import { AlbumDetailResponse } from '@/lib/action/AlbumAction';
 import useAlbumStore from '@/stores/album';
-import ActionButton from '../common/ActionButton';
 import AlbumDetailPageSkeleton from './AlbumDetailPageSkeleton';
 import NotFoundMessage from '../common/NotFoundMessage';
+import ActionButton from '../common/ActionButton';
 
 interface Props {
   albumResult: AlbumDetailResponse;

@@ -19,6 +19,7 @@ export const handleApiError = <T = unknown>(
   defaultData: T | null = null
 ): ApiResponse<T> => {
   if (axios.isAxiosError(error)) {
+    console.log(error);
     if (!error.response) {
       // Kasus API mati atau ga bisa connect
       return {

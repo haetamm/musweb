@@ -101,7 +101,7 @@ const ActionButton: React.FC<Props> = ({
   };
 
   return (
-    <div className="inline-block text-left" ref={dropdownRef}>
+    <div className="relative inline-block text-left" ref={dropdownRef}>
       <button
         onClick={toggleDropdown}
         className={`${canOpen ? 'text-white hover:text-white/20 cursor-pointer' : 'text-white/20'} `}
@@ -110,7 +110,7 @@ const ActionButton: React.FC<Props> = ({
       </button>
 
       {open && (
-        <div className="absolute right-2 z-100 mt-0 w-36 bg-gradient-to-tr from-indigo-800 to-purple-700 rounded-md shadow-lg ring-1 ring-white/10">
+        <div className="absolute right-0 z-100 mt-0 w-36 bg-gradient-to-tr from-indigo-800 to-purple-700 rounded-md shadow-lg ring-1 ring-white/10">
           {children ? (
             <div className="py-1 text-sm text-white">{children}</div>
           ) : (
